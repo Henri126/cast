@@ -1,0 +1,14 @@
+C:\Users\opilane\Source\Repos\Henri126\meetodcastimine\castimine\bin\Debug\net8.0\castimine.exe
+C:\Users\opilane\Source\Repos\Henri126\meetodcastimine\castimine\bin\Debug\net8.0\castimine.deps.json
+C:\Users\opilane\Source\Repos\Henri126\meetodcastimine\castimine\bin\Debug\net8.0\castimine.runtimeconfig.json
+C:\Users\opilane\Source\Repos\Henri126\meetodcastimine\castimine\bin\Debug\net8.0\castimine.dll
+C:\Users\opilane\Source\Repos\Henri126\meetodcastimine\castimine\bin\Debug\net8.0\castimine.pdb
+C:\Users\opilane\Source\Repos\Henri126\meetodcastimine\castimine\obj\Debug\net8.0\castimine.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\opilane\Source\Repos\Henri126\meetodcastimine\castimine\obj\Debug\net8.0\castimine.AssemblyInfoInputs.cache
+C:\Users\opilane\Source\Repos\Henri126\meetodcastimine\castimine\obj\Debug\net8.0\castimine.AssemblyInfo.cs
+C:\Users\opilane\Source\Repos\Henri126\meetodcastimine\castimine\obj\Debug\net8.0\castimine.csproj.CoreCompileInputs.cache
+C:\Users\opilane\Source\Repos\Henri126\meetodcastimine\castimine\obj\Debug\net8.0\castimine.dll
+C:\Users\opilane\Source\Repos\Henri126\meetodcastimine\castimine\obj\Debug\net8.0\refint\castimine.dll
+C:\Users\opilane\Source\Repos\Henri126\meetodcastimine\castimine\obj\Debug\net8.0\castimine.pdb
+C:\Users\opilane\Source\Repos\Henri126\meetodcastimine\castimine\obj\Debug\net8.0\castimine.genruntimeconfig.cache
+C:\Users\opilane\Source\Repos\Henri126\meetodcastimine\castimine\obj\Debug\net8.0\ref\castimine.dll
